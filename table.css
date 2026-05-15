@@ -1,0 +1,51 @@
+.three{
+    background-color:black;
+    color:white;
+    padding:20px;
+}
+body{
+    padding:40px
+    
+  
+}
+.first{
+    background-color:black;
+    color:white;
+    padding:20px;
+}
+.three__instagrame,.three__link{
+    color: blue;
+}
+.first__home{
+    background-color: red;
+    color:white;
+    padding: 5px;
+    text-decoration: none;
+    border:none;
+
+}
+.four{
+    
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.second__submit{
+    background-color:red;
+    color:white;
+    padding:5px;
+    border: none;
+
+}
+.second__input,.second__text,.second__submit{
+    margin-top:10px;
+}.second{
+    margin-top: 10px;
+}
+.second__input{
+    padding:10px;
+    border:none;
+    border-bottom:solid black;
+
+}

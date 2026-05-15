@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.top {
+    background-color: rgb(27, 27, 26);
+    color: white;
+    padding: 20px;
+
+
+}
+
+.second {
+    padding: 50PX;
+
+
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+
+
+
+}
+
+.top__contact {
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border: solid rgb(224, 213, 213) 2px;
+    display: inline-block;
+    padding: 5px;
+    margin: 5px;
+
+}
+
+.top__head {
+    font-size: 60px;
+}
+
+.top__head1 {
+    font-size: 30px;
+}
+
+.three,
+.four,
+.five,
+.six {
+    margin: 20px;
+}
+
+.five__para,
+.three__des,
+.four__des {
+    margin-top: 20px;
+}
+
+.three {
+    background-color: rgb(15, 78, 212);
+    color: black;
+    display: inline-block;
+    height: 200px;
+    padding: 20px;
+    vertical-align: top;
+    border-radius: 50px;
+}
+
+.four {
+    vertical-align: top;
+    background-color: rgb(226, 82, 24);
+    color: black;
+    display: inline-block;
+    height: 200px;
+    padding: 20px;
+    border-radius: 50px;
+
+
+}
+
+.three li,
+.four li {
+    list-style: none;
+}
+.six{
+    background-color: black;
+    color:white;
+    padding: 20px;
+}
